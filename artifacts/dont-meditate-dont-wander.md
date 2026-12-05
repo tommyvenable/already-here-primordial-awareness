@@ -1,4 +1,4 @@
-# Don't Meditate, Don't Wander
+# 2. Don't Meditate, Don't Wander
 
 You were the sky. That is where the last page left you, and it is a good place to stand, but it leaves a question hanging in the air, and the question is the whole of the matter. How do you remember? How do you go on remembering, in a kitchen, in traffic, in the middle of a hard conversation, without turning the remembering into one more thing you have to do?
 
