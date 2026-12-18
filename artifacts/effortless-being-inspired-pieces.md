@@ -30,7 +30,7 @@ You can do this a hundred times a day. Short moments, many times. Each one is a 
 
 There is a kind of meditation that is really just more effort. You sit down, you try to be calm, you try to keep the mind still, you try to become the person who finally gets it. And underneath all that trying is the same old assumption: that what you are is somewhere else, and you have to work your way to it.
 
-The old teachers of the Great Perfection pointed somewhere much closer. They said: don't meditate on anything, not even the smallest thing. And don't wander off. That's the whole of it. Don't add anything, and don't lose what is already here.
+There is a simpler instruction, and it points somewhere much closer. Don't meditate on anything, not even the smallest thing. And don't wander off. That's the whole of it. Don't add anything, and don't lose what is already here.
 
 It sounds like a riddle until you try it. Don't add anything means there's no special state to build, no experience to chase, no version of yourself to improve. Don't wander off means simply this: don't forget the knowing that's present right now. Not as a project. Not as a vigil you have to keep. Just don't forget.
 
